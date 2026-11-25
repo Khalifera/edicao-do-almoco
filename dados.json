@@ -1,0 +1,379 @@
+{
+  "id": "2026-11-25",
+  "data": "Quarta-feira, 25 de novembro de 2026",
+  "dataCurta": "25 de Novembro",
+  "cidade": "Curitiba, PR",
+  "subtitulo": "Resumo detalhado do dia para acompanhar seu almoço: política brasileira, geopolítica global, IA, Sport Club Internacional, engenharia civil, games, Star Wars e extras.",
+  "datasComemorativas": [
+    {
+      "titulo": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
+      "texto": "Instituída pela ONU em 1999 em memória das irmãs Mirabal (1960), abre os 16 Dias de Ativismo (até 10/12). No Brasil, o Ministério das Mulheres promove hoje o Dia M (#ConectadasSegurasVivas) contra a violência digital, somando-se ao Pacto Nacional contra o Feminicídio firmado em fevereiro de 2026.",
+      "fontes": [
+        {"nome": "ONU Brasil", "url": "https://brasil.un.org/pt-br/326596-guterres-%E2%80%9C-viol%C3%AAncia-contra-mulheres-e-meninas-%C3%A9-uma-vergonha-global%E2%80%9D"},
+        {"nome": "TVT News", "url": "https://tvtnews.com.br/25-novembro-eliminacao-violencia-contra-as-mulheres/"}
+      ]
+    },
+    {
+      "titulo": "Dia Nacional do Doador de Sangue",
+      "texto": "Celebrado oficialmente em 25 de novembro no Brasil para homenagear doadores voluntários e reforçar os estoques dos hemocentros antes do fim de ano. Uma única doação leva menos de uma hora e pode ajudar a salvar até quatro vidas.",
+      "fontes": [
+        {"nome": "CRF-CE", "url": "https://crfce.org.br/2026/11/25/calendario-dia-nacional-do-doador-de-sangue-25-de-novembro/"}
+      ]
+    }
+  ],
+  "secoes": [
+    {
+      "id": "politica",
+      "kicker": "Caderno 01",
+      "titulo": "Política Brasileira",
+      "filtro": "Política BR",
+      "colunas": 2,
+      "itens": [
+        {
+          "id": "pol-1",
+          "tag": "Ajuste Fiscal • Alvorada",
+          "data": "25/11/2026",
+          "titulo": "Lula reúne ministros e Galípolo no Alvorada para costurar nova PEC fiscal de R$ 20 bilhões",
+          "paragrafos": [
+            "Lula reuniu-se nesta quarta-feira no Alvorada com Geraldo Alckmin, Gabriel Galípolo (BC), Dario Durigan (Fazenda), Bruno Moretti (Planejamento) e Miriam Belchior (Casa Civil) para desenhar a segunda etapa do ajuste fiscal.",
+            "A proposta mira economia adicional estimada em R$ 20 bilhões sobre despesas obrigatórias sem alterar pisos de saúde e educação ou desvincular o salário mínimo. Davi Alcolumbre sinalizou ser possível votar ainda em 2026 com acordo."
+          ],
+          "fontes": [{"nome": "Canal MyNews", "url": "https://canalmynews.com.br/politica/lula-reune-ministros-para-discutir-nova-etapa-do-ajuste-fiscal/"}]
+        },
+        {
+          "id": "pol-2",
+          "tag": "STF • Bastidores",
+          "data": "25/11/2026",
+          "titulo": "Impasse entre Jorge Messias e Rodrigo Pacheco zera o jogo na disputa por vaga no STF",
+          "paragrafos": [
+            "A dificuldade do Planalto em avançar com Jorge Messias (rejeitado pelo Senado em abril por 42 a 34) somada à resistência a indicar Rodrigo Pacheco levou aliados a discutir zerar o jogo para a vaga no Supremo.",
+            "Com o impasse prolongado, ganhou força entre interlocutores a busca por alternativas consensuais, abrindo espaço para candidatas mulheres na disputa."
+          ],
+          "fontes": [{"nome": "Folha de S.Paulo", "url": "https://www1.folha.uol.com.br/poder/2026/11/impasse-entre-messias-e-pacheco-zera-corrida-ao-stf-e-lula-ve-profusao-de-candidatas.shtml"}]
+        },
+        {
+          "id": "pol-3",
+          "tag": "Senado • CCJ",
+          "data": "25/11/2026",
+          "titulo": "CCJ do Senado aprova PEC que dá status constitucional ao Fundo do Distrito Federal",
+          "paragrafos": [
+            "A CCJ do Senado aprovou hoje a PEC 1/2025, redefinindo o artigo 21 da Constituição sobre o financiamento da segurança e de serviços essenciais do DF.",
+            "O texto fixa o dever constitucional da União de financiar o DF por meio do FCDF (corrigido pela receita corrente líquida federal) e segue agora para os plenários do Senado e da Câmara."
+          ],
+          "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ccj-do-senado-aprova-pec-sobre-papel-da-uniao-no-financiamento-do-df"}]
+        },
+        {
+          "id": "pol-4",
+          "tag": "Defesa & Soberania",
+          "data": "25/11/2026",
+          "titulo": "CRE do Senado aprova Frente Parlamentar Mista de Defesa, Segurança e Soberania",
+          "paragrafos": [
+            "A Comissão de Relações Exteriores do Senado aprovou o PRS 55/2026, criando a Frente Parlamentar Mista voltada à proteção de fronteiras, Amazônia e litoral.",
+            "A comissão também aprovou medidas protetivas para mulheres no Mercosul e recomendou uma agência nacional contra ataques digitais."
+          ],
+          "fontes": [{"nome": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/11/25/frente-parlamentar-mista-de-defesa-seguranca-e-soberania-e-aprovada-na-cre"}]
+        },
+        {
+          "id": "pol-5",
+          "tag": "Contas Públicas • Sanção",
+          "data": "24–25/11/2026",
+          "titulo": "Sancionado sem vetos, pacote fiscal de R$ 56 bilhões entra em vigor visando superávit em 2027",
+          "paragrafos": [
+            "Publicada como Lei Complementar 239/2026, a primeira etapa do ajuste fiscal limita despesas e projeta impacto de R$ 56 bilhões no caixa federal para buscar superávit de R$ 18,7 bilhões em 2027. No Senado, o plenário também aprovou o novo Plano Nacional de Cultura (PL 5894/2025)."
+          ],
+          "fontes": [
+            {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-sanciona-ajuste-fiscal-aprovado-no-congresso"},
+            {"nome": "TV Senado", "url": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/edicao-da-manha-sancionado-sem-vetos-o-ajuste-fiscal-do-governo"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geopolitica",
+      "kicker": "Caderno 02",
+      "titulo": "Geopolítica Global",
+      "filtro": "Geopolítica",
+      "colunas": 2,
+      "itens": [
+        {
+          "id": "geo-1",
+          "tag": "Clima & Diplomacia",
+          "data": "25/11/2026",
+          "titulo": "Papa Leão chama fracasso da COP31 de preocupante e cobra líderes globais",
+          "paragrafos": [
+            "Na audiência semanal no Vaticano, o Papa Leão criticou o encerramento sem consenso da COP31 no domingo (22/11) — primeiro fracasso de uma cúpula climática da ONU sem acordo desde Copenhague 2009.",
+            "A União Europeia e outros blocos rejeitaram o texto final das presidências da Turquia e da Austrália."
+          ],
+          "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/internacional/papa-leao-chama-fracasso-da-cop31-de-preocupante/"}]
+        },
+        {
+          "id": "geo-2",
+          "tag": "Oriente Médio • Defesa",
+          "data": "25/11/2026",
+          "titulo": "Coalizão saudita intercepta 4 drones sobre Ras Tanura após ataque que feriu 11 em Riade",
+          "paragrafos": [
+            "As defesas aéreas sauditas destruíram quatro drones sobre a área petrolífera de Ras Tanura sem feridos, um dia após um drone atingir uma torre no King Abdullah Financial District, em Riade, ferindo 11 pessoas.",
+            "A coalizão culpou os Houthis do Iêmen e prometeu resposta firme."
+          ],
+          "fontes": [{"nome": "Anadolu Agency", "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-4-drones-over-eastern-province/4136591"}]
+        },
+        {
+          "id": "geo-3",
+          "tag": "Rússia & Ucrânia • Energia",
+          "data": "25/11/2026",
+          "titulo": "Putin diz que retaliação é inevitável após ataques ucranianos cortarem refino russo",
+          "paragrafos": [
+            "Em reunião no Kremlin, Vladimir Putin afirmou que medidas retaliatórias são inevitáveis diante dos bombardeios de drones ucranianos contra refinarias russas.",
+            "Estimativas citadas pela Reuters indicam queda de 45% na capacidade de refino russa desde o fim de outubro."
+          ],
+          "fontes": [{"nome": "MLQ.ai", "url": "https://mlq.ai/news/putin-says-retaliation-is-inevitable-after-ukraine-hits-russian-oil-plants/"}]
+        },
+        {
+          "id": "geo-4",
+          "tag": "Segurança Alimentar • ONU",
+          "data": "25/11/2026",
+          "titulo": "ONU alerta que guerras na Ucrânia e no Oriente Médio ameaçam comida de 7,3 milhões de pessoas",
+          "paragrafos": [
+            "O Programa Mundial de Alimentos advertiu que bloqueios e ataques marítimos colocam em risco a assistência alimentar de 7,3 milhões de pessoas em países como Somália, Sudão e Iêmen, apesar de silos cheios na Ucrânia e na Polônia."
+          ],
+          "fontes": [{"nome": "Democracy Now!", "url": "https://www.democracynow.org/2026/11/25/headlines/world_food_programme_warns_wars_in_ukraine_and_mideast_are_jeopardizing_food_aid_for_millions"}]
+        },
+        {
+          "id": "geo-5",
+          "tag": "América Latina • Integração",
+          "data": "25/11/2026",
+          "titulo": "CAF aposta em integração regional e confirma 10 chefes de Estado em fórum no Panamá",
+          "paragrafos": [
+            "O presidente executivo do CAF, Sergio Díaz-Granados, anunciou a 3ª edição do Fórum Internacional da América Latina (27–28/01/2027, Cidade do Panamá) com 10 chefes de Estado confirmados; Lula ainda avalia presença."
+          ],
+          "fontes": [{"nome": "Folha de S.Paulo", "url": "https://www1.folha.uol.com.br/folha-social-mais/2026/11/integracao-na-america-latina-pode-tirar-regiao-de-crescimento-mediocre-diz-presidente-do-caf.shtml"}]
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "kicker": "Caderno 03 • Fronteira Tecnológica",
+      "titulo": "Inteligência Artificial: Gemini, GPT & Claude",
+      "filtro": "IA",
+      "colunas": 3,
+      "itens": [
+        {
+          "id": "ia-1",
+          "tag": "Google Gemini",
+          "data": "23–24/11/2026",
+          "titulo": "Gemini 4 Neon estreia para engenharia complexa e Google AI Pro ganha 50% off",
+          "paragrafos": [
+            "O Google lançou o Gemini 4 Neon para engenharia de software complexa e ciência (61 pontos no Artificial Analysis Intelligence Index, #3 geral no nível xhigh), disponível na API paga e planos Google AI Pro e Ultra.",
+            "Na Black Friday, o plano anual Google AI Pro caiu 50% (R$ 484,90/ano, cerca de R$ 40,41/mês)."
+          ],
+          "fontes": [
+            {"nome": "Blog Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"},
+            {"nome": "Canaltech", "url": "https://canaltech.com.br/mercado/gemini-esta-com-50-de-desconto-na-black-friday-veja-como-aproveitar/"}
+          ]
+        },
+        {
+          "id": "ia-2",
+          "tag": "OpenAI GPT",
+          "data": "24–25/11/2026",
+          "titulo": "GPT-6 projeta estruturas e sequências de proteínas usando apenas raciocínio e código",
+          "paragrafos": [
+            "Estudo da OpenAI mostrou que a família GPT-6 cria proteínas e sequências de aminoácidos sem modelos biológicos dedicados na fase de design, usando linguagem natural e execução de código.",
+            "Em testes de laboratório com a Onava, 35 de 322 candidatos do GPT-6.2 (10,9%) mostraram ligação em cinco alvos."
+          ],
+          "fontes": [
+            {"nome": "OpenAI", "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"},
+            {"nome": "AI Brasil", "url": "https://aibrasil.ai/noticia/gpt-6-projeta-proteinas-sem-depender-de-modelos-especializados-de-biologia"}
+          ]
+        },
+        {
+          "id": "ia-3",
+          "tag": "Anthropic Claude",
+          "data": "20–25/11/2026",
+          "titulo": "Pesquisador da Anthropic afirma ter provado a Hipótese de Riemann com ajuda do Claude",
+          "paragrafos": [
+            "O matemático Levent Alpöge anunciou uma demonstração formal em Lean da Hipótese de Riemann escrita em seis semanas com apoio do Claude.",
+            "Especialistas destacam que a validação independente completa ainda levará meses. O anúncio coincidiu com a semana do IPO de US$ 81,3 bilhões da Anthropic."
+          ],
+          "fontes": [
+            {"nome": "Revista Quero", "url": "https://querobolsa.com.br/revista/ia-claude-hipotese-de-riemann"},
+            {"nome": "StartSe", "url": "https://www.startse.com/artigos/ia-em-2026-a-linha-do-tempo-do-ano-que-define-2027/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inter",
+      "kicker": "Caderno 04 • Clube do Povo",
+      "titulo": "Sport Club Internacional",
+      "filtro": "Internacional",
+      "colunas": 2,
+      "itens": [
+        {
+          "id": "int-1",
+          "tag": "CT Parque Gigante • Brasileirão",
+          "data": "25/11/2026",
+          "titulo": "Inter inicia preparação no Parque Gigante para duelo contra o RB Bragantino",
+          "paragrafos": [
+            "O elenco colorado treinou na manhã desta quarta-feira (25/11) mirando o duelo de domingo (29/11), às 18h30, no Beira-Rio, pela 37ª rodada do Brasileirão 2026, após o revés por 5 a 2 diante do Vitória."
+          ],
+          "fontes": [{"nome": "Site Oficial do Inter", "url": "https://internacional.com.br/noticias/masculino/equipe-se-prepara-para-enfrentar-o-bragantino"}]
+        },
+        {
+          "id": "int-2",
+          "tag": "Beira-Rio • Serviço de Jogo",
+          "data": "25/11/2026",
+          "titulo": "Serviço de jogo para Inter x Bragantino destaca acesso exclusivo por biometria facial",
+          "paragrafos": [
+            "Portões abrem às 16h30 de domingo (29/11) e fecham aos 20 minutos do 2º tempo. Sócio Coloradinho precisa confirmar Check-In e crianças não sócias de 5 a 11 anos devem emitir ingresso gratuito no Mundo Colorado."
+          ],
+          "fontes": [{"nome": "Serviço de Jogo", "url": "https://internacional.com.br/noticias/masculino/servico-de-jogo-internacional-x-rb-bragantino-37-rodada-brasileirao-2026"}]
+        }
+      ]
+    },
+    {
+      "id": "engenharia",
+      "kicker": "Caderno 05 • Construção & Materiais",
+      "titulo": "3 Inovações em Engenharia Civil",
+      "filtro": "Engenharia Civil",
+      "colunas": 3,
+      "itens": [
+        {
+          "id": "eng-1",
+          "tag": "Carbono Negativo",
+          "metrica": "-14 kg CO2/m³",
+          "titulo": "Concreto com Biochar sequestra carbono e atinge balanço negativo em piloto",
+          "paragrafos": [
+            "A Holcim apresentou concreto com biochar de resíduos florestais e borra de café em piloto no Canary Wharf (Londres), alcançando pegada líquida de -14 kg de CO2/m³ (ciclo A1–A3)."
+          ],
+          "fontes": [{"nome": "Holcim", "url": "https://www.holcim.com/who-we-are/our-stories/construction-innovations-in-2026"}]
+        },
+        {
+          "id": "eng-2",
+          "tag": "Impressão 3D • MIT",
+          "metrica": "Ponte 2,3 m",
+          "titulo": "MIT integra limites de impressoras 3D à otimização topológica de pontes",
+          "paragrafos": [
+            "Pesquisadores do MIT embutiram restrições reais de bicos e trajetórias contínuas no cálculo estrutural, validando o método em uma ponte de concreto impressa de 2,3 metros submetida a ensaio de carga."
+          ],
+          "fontes": [{"nome": "MIT News", "url": "https://news.mit.edu/2026/3d-printed-bridge-points-to-greener-construction-0715"}]
+        },
+        {
+          "id": "eng-3",
+          "tag": "Materiais Avançados",
+          "metrica": "UHPC + Fibras",
+          "titulo": "Concreto de Ultra-Alto Desempenho (UHPC) avança na reabilitação leve de pontes",
+          "paragrafos": [
+            "Com relação água/aglomerante ultrabaixa, empacotamento granular denso e fibras de aço, o UHPC consolida-se em 2026 em juntas pré-moldadas e reforço de tabuleiros com maior controle de fissuração."
+          ],
+          "fontes": [{"nome": "The Concrete Talk", "url": "https://theconcretetalk.com/concrete-technology-innovations"}]
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "kicker": "Caderno 06 • Cultura Pop",
+      "titulo": "Games & Geek",
+      "filtro": "Games & Geek",
+      "colunas": 3,
+      "itens": [
+        {
+          "id": "gam-1",
+          "tag": "Lançamentos",
+          "data": "23–29/11/2026",
+          "titulo": "Semana pós-GTA 6 traz 32 novos jogos para consoles e PC",
+          "paragrafos": [
+            "Entre 23 e 29 de novembro chegam 32 títulos para PS5, Xbox Series, Switch e PC, incluindo Deep Rock Galactic: Survivor – Knockout Expansion, Arctic Drive e Storage Hunter Simulator."
+          ],
+          "fontes": [{"nome": "Oficina da Net", "url": "https://www.oficinadanet.com.br/games/74358-lancamentos-jogos-semana-23-a-29-novembro-2026"}]
+        },
+        {
+          "id": "gam-2",
+          "tag": "Xbox",
+          "data": "23–27/11/2026",
+          "titulo": "Programação Xbox mistura automação cozy, sobrevivência e co-op de sofá",
+          "paragrafos": [
+            "Destaques oficiais da semana incluem Jaden Industries: Cozy Automation Puzzler, The Spotter: Dig or Die e Bungle Brawl: Couch Co-op Party."
+          ],
+          "fontes": [{"nome": "Notícias Guará", "url": "https://www.noticiasguara.com.br/noticias/xbox-inicia-semana-com-novos-jogos-de-estrategia-sobrevivencia-e-acao-cooperativa"}]
+        },
+        {
+          "id": "gam-3",
+          "tag": "Adaptação • Netflix",
+          "data": "Nov/2026",
+          "titulo": "Donald Glover vai escrever, produzir e estrelar série live-action de PUBG na Netflix",
+          "paragrafos": [
+            "Em parceria com a Krafton, Donald e Stephen Glover comandam a série live-action de PUBG: Battlegrounds na Netflix, aproveitando a alta de 25% na receita da marca em 2026."
+          ],
+          "fontes": [{"nome": "Rolling Stone Brasil", "url": "https://rollingstone.com.br/entretenimento/donald-glover-vai-produzir-serie-live-action-de-pubg-para-a-netflix/"}]
+        }
+      ]
+    },
+    {
+      "id": "starwars",
+      "kicker": "Star Wars • 50 Anos",
+      "titulo": "Star Wars",
+      "filtro": "Star Wars",
+      "colunas": 1,
+      "itens": [
+        {
+          "id": "sw-1",
+          "tag": "★ Star Wars • 50 Anos",
+          "data": "23/11/2026",
+          "titulo": "Star Wars original (1977) ganha relançamento inédito em IMAX 70mm em fevereiro de 2027",
+          "paragrafos": [
+            "Para celebrar os 50 anos da estreia, Star Wars: Episódio IV – Uma Nova Esperança voltará aos cinemas em exibição inédita em película IMAX 70mm em 18 de fevereiro de 2027, integrando ações comemorativas que incluem uma parceria global com a Aston Martin."
+          ],
+          "fontes": [
+            {"nome": "Canaltech", "url": "https://canaltech.com.br/entretenimento/star-wars-original-ganha-relancamento-inedito-em-imax-70mm-veja-data-de-estreia/"},
+            {"nome": "ABC do ABC", "url": "https://www.abcdoabc.com.br/aston-martin-e-star-wars-50-anos-da-franquia/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "kicker": "Sobremesa Editorial",
+      "titulo": "História, Curiosidade & Piada",
+      "filtro": "Extras",
+      "colunas": 2,
+      "itens": [
+        {
+          "id": "ext-1",
+          "destaque": true,
+          "tag": "⚔️ História Militar • 1943",
+          "data": "Segunda Guerra Mundial",
+          "titulo": "Operação Mincemeat: o cadáver fictício que enganou Hitler e abriu caminho para a Sicília",
+          "paragrafos": [
+            "Em 1943, para esconder que os Aliados invadiriam a Sicília, os oficiais britânicos Ewen Montagu e Charles Cholmondeley vestiram o corpo de Glyndwr Michael como o fictício Major William Martin, com cartas falsas indicando que o ataque real ocorreria na Grécia e na Sardenha.",
+            "Lançado na costa da Espanha em abril de 1943, o dossiê chegou rapidamente a Berlim. Hitler deslocou divisões blindadas da Sicília para a Grécia, garantindo o sucesso do desembarque aliado em julho de 1943."
+          ],
+          "fontes": [{"nome": "Aventuras na História", "url": "https://aventurasnahistoria.com.br/noticias/reportagem/operacao-mincemeat-quando-um-cadaver-enganou-hitler.phtml"}]
+        },
+        {
+          "id": "ext-2",
+          "tag": "💡 Curiosidade Pouco Conhecida",
+          "data": "3 de setembro de 1967",
+          "titulo": "Dagen H: o domingo em que a Suécia trocou a mão de direção do país inteiro às 5h",
+          "paragrafos": [
+            "Apesar de 82,9% terem votado contra no referendo de 1955, a Suécia trocou o trânsito da esquerda para a direita em 3 de setembro de 1967 para alinhar-se aos vizinhos escandinavos. Houve 157 batidas leves sem mortes no dia, e os óbitos no trânsito caíram 20% no primeiro ano."
+          ],
+          "fontes": [
+            {"nome": "AutoPapo", "url": "https://autopapo.com.br/noticia/10-curiosidades-carros/"},
+            {"nome": "Listen & Learn", "url": "https://www.listenandlearn.com.br/blog/lado-dirigir-paises/"}
+          ]
+        },
+        {
+          "id": "ext-3",
+          "tag": "😄 Piada do Almoço",
+          "data": "Pausa leve",
+          "titulo": "O engenheiro civil e o arquiteto no restaurante",
+          "paragrafos": [
+            "Um engenheiro civil e um arquiteto estão almoçando juntos quando o garçom pergunta se o engenheiro acha que o copo está meio cheio ou meio vazio."
+          ],
+          "piadaResposta": "O engenheiro olha bem para o copo, faz uma conta rápida no guardanapo e responde: \"Nem meio cheio, nem meio vazio. Esse copo simplesmente foi superdimensionado com coeficiente de segurança igual a 2!\"",
+          "fontes": []
+        }
+      ]
+    }
+  ]
+}
