@@ -1,23 +1,16 @@
 {
-  "id": "2026-11-25",
-  "data": "Quarta-feira, 25 de novembro de 2026",
-  "dataCurta": "25 de Novembro",
+  "id": "2026-11-26",
+  "data": "Quinta-feira, 26 de novembro de 2026",
+  "dataCurta": "26 de Novembro",
   "cidade": "Curitiba, PR",
   "subtitulo": "Resumo detalhado do dia para acompanhar seu almoço: política brasileira, geopolítica global, IA, Sport Club Internacional, engenharia civil, games, Star Wars e extras.",
   "datasComemorativas": [
     {
-      "titulo": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-      "texto": "Instituída pela ONU em 1999 em memória das irmãs Mirabal (1960), abre os 16 Dias de Ativismo (até 10/12). No Brasil, o Ministério das Mulheres promove hoje o Dia M (#ConectadasSegurasVivas) contra a violência digital, somando-se ao Pacto Nacional contra o Feminicídio firmado em fevereiro de 2026.",
+      "titulo": "Dia do Corpo Auxiliar da Marinha e Dia Interamericano do Ministério Público",
+      "texto": "No Brasil, 26 de novembro marca o Dia do Corpo Auxiliar da Marinha (quadro técnico e de saúde que apoia a Força Naval) e o Dia Interamericano do Ministério Público, voltado à cooperação jurídica nas Américas.",
       "fontes": [
-        {"nome": "ONU Brasil", "url": "https://brasil.un.org/pt-br/326596-guterres-%E2%80%9C-viol%C3%AAncia-contra-mulheres-e-meninas-%C3%A9-uma-vergonha-global%E2%80%9D"},
-        {"nome": "TVT News", "url": "https://tvtnews.com.br/25-novembro-eliminacao-violencia-contra-as-mulheres/"}
-      ]
-    },
-    {
-      "titulo": "Dia Nacional do Doador de Sangue",
-      "texto": "Celebrado oficialmente em 25 de novembro no Brasil para homenagear doadores voluntários e reforçar os estoques dos hemocentros antes do fim de ano. Uma única doação leva menos de uma hora e pode ajudar a salvar até quatro vidas.",
-      "fontes": [
-        {"nome": "CRF-CE", "url": "https://crfce.org.br/2026/11/25/calendario-dia-nacional-do-doador-de-sangue-25-de-novembro/"}
+        {"nome": "Datas Comemorativas", "url": "https://www.datascomemorativas.me/"},
+        {"nome": "Wikipédia (26/11)", "url": "https://pt.wikipedia.org/wiki/26_de_novembro"}
       ]
     }
   ],
@@ -31,60 +24,54 @@
       "itens": [
         {
           "id": "pol-1",
-          "tag": "Ajuste Fiscal • Alvorada",
-          "data": "25/11/2026",
-          "titulo": "Lula reúne ministros e Galípolo no Alvorada para costurar nova PEC fiscal de R$ 20 bilhões",
+          "tag": "STF • PGR",
+          "data": "26/11/2026",
+          "titulo": "PGR denuncia deputado Gustavo Gayer ao STF por suposto desvio de cota parlamentar",
           "paragrafos": [
-            "Lula reuniu-se nesta quarta-feira no Alvorada com Geraldo Alckmin, Gabriel Galípolo (BC), Dario Durigan (Fazenda), Bruno Moretti (Planejamento) e Miriam Belchior (Casa Civil) para desenhar a segunda etapa do ajuste fiscal.",
-            "A proposta mira economia adicional estimada em R$ 20 bilhões sobre despesas obrigatórias sem alterar pisos de saúde e educação ou desvincular o salário mínimo. Davi Alcolumbre sinalizou ser possível votar ainda em 2026 com acordo."
+            "A Procuradoria-Geral da República denunciou ao Supremo o deputado federal e senador eleito Gustavo Gayer (PL-GO) e outras 24 pessoas por associação criminosa, peculato e uso de documento falso, sob relatoria de Alexandre de Moraes.",
+            "Gayer nega irregularidades e afirma que a denúncia tem caráter de intimidação política."
           ],
-          "fontes": [{"nome": "Canal MyNews", "url": "https://canalmynews.com.br/politica/lula-reune-ministros-para-discutir-nova-etapa-do-ajuste-fiscal/"}]
+          "fontes": [{"nome": "Congresso em Foco", "url": "https://www.congressoemfoco.com.br/amp/noticia/131907/pgr-denuncia-gustavo-gayer-ao-stf-por-desvio-de-cota-parlamentar"}]
         },
         {
           "id": "pol-2",
-          "tag": "STF • Bastidores",
-          "data": "25/11/2026",
-          "titulo": "Impasse entre Jorge Messias e Rodrigo Pacheco zera o jogo na disputa por vaga no STF",
+          "tag": "Senado • Agências",
+          "data": "26/11/2026",
+          "titulo": "Senado acelera projeto que abre agências reguladoras a políticos antes de novas indicações",
           "paragrafos": [
-            "A dificuldade do Planalto em avançar com Jorge Messias (rejeitado pelo Senado em abril por 42 a 34) somada à resistência a indicar Rodrigo Pacheco levou aliados a discutir zerar o jogo para a vaga no Supremo.",
-            "Com o impasse prolongado, ganhou força entre interlocutores a busca por alternativas consensuais, abrindo espaço para candidatas mulheres na disputa."
+            "Com 21 diretorias vagas nas 12 agências federais, o Senado acelerou a tramitação de projeto que flexibiliza a quarentena da Lei das Estatais antes de Lula enviar novos nomes."
           ],
-          "fontes": [{"nome": "Folha de S.Paulo", "url": "https://www1.folha.uol.com.br/poder/2026/11/impasse-entre-messias-e-pacheco-zera-corrida-ao-stf-e-lula-ve-profusao-de-candidatas.shtml"}]
+          "fontes": [{"nome": "eixos", "url": "https://eixos.com.br/newsletters/comece-seu-dia/senado-acelera-projeto-que-abre-as-agencias-a-politicos-antes-de-lula-indicar-novos-diretores/"}]
         },
         {
           "id": "pol-3",
-          "tag": "Senado • CCJ",
-          "data": "25/11/2026",
-          "titulo": "CCJ do Senado aprova PEC que dá status constitucional ao Fundo do Distrito Federal",
+          "tag": "Contas Públicas • IBGE",
+          "data": "26/11/2026",
+          "titulo": "Demanda por financiamento das contas públicas cresceu 27,1% e atingiu R$ 936,2 bi",
           "paragrafos": [
-            "A CCJ do Senado aprovou hoje a PEC 1/2025, redefinindo o artigo 21 da Constituição sobre o financiamento da segurança e de serviços essenciais do DF.",
-            "O texto fixa o dever constitucional da União de financiar o DF por meio do FCDF (corrigido pela receita corrente líquida federal) e segue agora para os plenários do Senado e da Câmara."
+            "Dados divulgados hoje pelo IBGE mostram que a necessidade de financiamento líquida do governo geral subiu 27,1% em 2025, puxada por alta de 11,4% na despesa total e maior custo dos juros."
           ],
-          "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ccj-do-senado-aprova-pec-sobre-papel-da-uniao-no-financiamento-do-df"}]
+          "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/contas-publicas-demanda-por-financiamento-cresceu-271-em-2025"}]
         },
         {
           "id": "pol-4",
-          "tag": "Defesa & Soberania",
-          "data": "25/11/2026",
-          "titulo": "CRE do Senado aprova Frente Parlamentar Mista de Defesa, Segurança e Soberania",
+          "tag": "Saúde • Povos Indígenas",
+          "data": "26/11/2026",
+          "titulo": "Após 24 anos, Ministério da Saúde atualiza Política Nacional de Saúde dos Povos Indígenas",
           "paragrafos": [
-            "A Comissão de Relações Exteriores do Senado aprovou o PRS 55/2026, criando a Frente Parlamentar Mista voltada à proteção de fronteiras, Amazônia e litoral.",
-            "A comissão também aprovou medidas protetivas para mulheres no Mercosul e recomendou uma agência nacional contra ataques digitais."
+            "Portaria assinada por Alexandre Padilha atualiza pela primeira vez desde 2002 a política de saúde indígena no SUS, incorporando atenção psicossocial e reconhecimento de medicinas tradicionais."
           ],
-          "fontes": [{"nome": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/11/25/frente-parlamentar-mista-de-defesa-seguranca-e-soberania-e-aprovada-na-cre"}]
+          "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/apos-24-anos-politica-de-saude-de-povos-indigenas-e-atualizada"}]
         },
         {
           "id": "pol-5",
-          "tag": "Contas Públicas • Sanção",
-          "data": "24–25/11/2026",
-          "titulo": "Sancionado sem vetos, pacote fiscal de R$ 56 bilhões entra em vigor visando superávit em 2027",
+          "tag": "Congresso • Bastidores",
+          "data": "26/11/2026",
+          "titulo": "Centrão articula contenção ao PL no Congresso e sinaliza reaproximação com Lula",
           "paragrafos": [
-            "Publicada como Lei Complementar 239/2026, a primeira etapa do ajuste fiscal limita despesas e projeta impacto de R$ 56 bilhões no caixa federal para buscar superávit de R$ 18,7 bilhões em 2027. No Senado, o plenário também aprovou o novo Plano Nacional de Cultura (PL 5894/2025)."
+            "Partidos do Centrão negociam com a centro-esquerda e a esquerda para barrar o PL nas presidências da Câmara, do Senado e das principais comissões permanentes a partir de 2027."
           ],
-          "fontes": [
-            {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-sanciona-ajuste-fiscal-aprovado-no-congresso"},
-            {"nome": "TV Senado", "url": "https://www12.senado.leg.br/tv/programas/senado-noticias/2026/11/edicao-da-manha-sancionado-sem-vetos-o-ajuste-fiscal-do-governo"}
-          ]
+          "fontes": [{"nome": "IHU Unisinos", "url": "https://www.ihu.unisinos.br/673839-conciliacao-escandalosa-ou-intensificacao-dos-programas-sociais-de-qual-lado-lula-escolhera-ficar-entrevista-especial-com-ruda-ricci"}]
         }
       ]
     },
@@ -97,56 +84,53 @@
       "itens": [
         {
           "id": "geo-1",
-          "tag": "Clima & Diplomacia",
-          "data": "25/11/2026",
-          "titulo": "Papa Leão chama fracasso da COP31 de preocupante e cobra líderes globais",
+          "tag": "União Europeia • Ucrânia",
+          "data": "26/11/2026",
+          "titulo": "Líderes da UE divergem sobre orçamento ao avaliar empréstimo de US$ 49 bi para a Ucrânia",
           "paragrafos": [
-            "Na audiência semanal no Vaticano, o Papa Leão criticou o encerramento sem consenso da COP31 no domingo (22/11) — primeiro fracasso de uma cúpula climática da ONU sem acordo desde Copenhague 2009.",
-            "A União Europeia e outros blocos rejeitaram o texto final das presidências da Turquia e da Austrália."
+            "Reunidos em cúpula em Bruxelas nesta quinta-feira, chefes de Estado da União Europeia debatem cortes orçamentários enquanto avaliam um pacote de US$ 49 bilhões em empréstimos para Kyiv."
           ],
-          "fontes": [{"nome": "CNN Brasil", "url": "https://www.cnnbrasil.com.br/internacional/papa-leao-chama-fracasso-da-cop31-de-preocupante/"}]
+          "fontes": [{"nome": "AP News", "url": "https://apnews.com/article/europe-ukraine-budget-summit-loan-debt-f073925a2ed77232e0d7db404600985e"}]
         },
         {
           "id": "geo-2",
-          "tag": "Oriente Médio • Defesa",
-          "data": "25/11/2026",
-          "titulo": "Coalizão saudita intercepta 4 drones sobre Ras Tanura após ataque que feriu 11 em Riade",
+          "tag": "Comércio • EUA",
+          "data": "26/11/2026",
+          "titulo": "EUA propõem tarifas de até 20% sobre União Europeia, China e mais 12 parceiros",
           "paragrafos": [
-            "As defesas aéreas sauditas destruíram quatro drones sobre a área petrolífera de Ras Tanura sem feridos, um dia após um drone atingir uma torre no King Abdullah Financial District, em Riade, ferindo 11 pessoas.",
-            "A coalizão culpou os Houthis do Iêmen e prometeu resposta firme."
+            "Após investigação sob a Seção 301 sobre excesso de capacidade industrial, o governo Trump propôs tarifas de até 20% contra UE, China, Índia, Japão e outros parceiros a partir de janeiro."
           ],
-          "fontes": [{"nome": "Anadolu Agency", "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepts-4-drones-over-eastern-province/4136591"}]
+          "fontes": [{"nome": "Arab News / AFP", "url": "https://www.arabnews.pk/world/us-unveils-tariffs-on-eu-china-and-others-over-unfair-trade-3008106"}]
         },
         {
           "id": "geo-3",
-          "tag": "Rússia & Ucrânia • Energia",
-          "data": "25/11/2026",
-          "titulo": "Putin diz que retaliação é inevitável após ataques ucranianos cortarem refino russo",
+          "tag": "China • Diplomacia",
+          "data": "26/11/2026",
+          "titulo": "China reage a novas tarifas dos EUA, cobra diálogo e ameaça medidas de resposta",
           "paragrafos": [
-            "Em reunião no Kremlin, Vladimir Putin afirmou que medidas retaliatórias são inevitáveis diante dos bombardeios de drones ucranianos contra refinarias russas.",
-            "Estimativas citadas pela Reuters indicam queda de 45% na capacidade de refino russa desde o fim de outubro."
+            "Pequim classificou a investigação americana como unilateralismo baseado em premissa falsa, pediu retorno ao diálogo e afirmou que se reserva o direito de adotar medidas de proteção."
           ],
-          "fontes": [{"nome": "MLQ.ai", "url": "https://mlq.ai/news/putin-says-retaliation-is-inevitable-after-ukraine-hits-russian-oil-plants/"}]
+          "fontes": [{"nome": "Agência Brasil / Reuters", "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/china-questoes-comerciais-com-eua-devem-ser-resolvidas-com-dialogo"}]
         },
         {
           "id": "geo-4",
-          "tag": "Segurança Alimentar • ONU",
-          "data": "25/11/2026",
-          "titulo": "ONU alerta que guerras na Ucrânia e no Oriente Médio ameaçam comida de 7,3 milhões de pessoas",
+          "tag": "OTAN • Segurança",
+          "data": "26/11/2026",
+          "titulo": "Trump e chefe da OTAN Mark Rutte discutem Ucrânia, Irã e gastos militares na Flórida",
           "paragrafos": [
-            "O Programa Mundial de Alimentos advertiu que bloqueios e ataques marítimos colocam em risco a assistência alimentar de 7,3 milhões de pessoas em países como Somália, Sudão e Iêmen, apesar de silos cheios na Ucrânia e na Polônia."
+            "Em Mar-a-Lago, Trump e Mark Rutte trataram da guerra na Ucrânia, do conflito no Irã e de gastos de defesa. Na mesma madrugada, a coalizão saudita interceptou 2 mísseis balísticos rumo a Riade."
           ],
-          "fontes": [{"nome": "Democracy Now!", "url": "https://www.democracynow.org/2026/11/25/headlines/world_food_programme_warns_wars_in_ukraine_and_mideast_are_jeopardizing_food_aid_for_millions"}]
+          "fontes": [{"nome": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-26-2026/4138215"}]
         },
         {
           "id": "geo-5",
-          "tag": "América Latina • Integração",
-          "data": "25/11/2026",
-          "titulo": "CAF aposta em integração regional e confirma 10 chefes de Estado em fórum no Panamá",
+          "tag": "Europa • Soberania Tech",
+          "data": "25–26/11/2026",
+          "titulo": "Comissão Europeia propõe Quantum Act e fundo soberano de € 50 bi para tecnologia e IA",
           "paragrafos": [
-            "O presidente executivo do CAF, Sergio Díaz-Granados, anunciou a 3ª edição do Fórum Internacional da América Latina (27–28/01/2027, Cidade do Panamá) com 10 chefes de Estado confirmados; Lula ainda avalia presença."
+            "Em meio às tensões comerciais com os EUA, Bruxelas apresentou o Quantum Act e um fundo soberano de € 50 bilhões voltado a computação quântica, IA e escala industrial europeia."
           ],
-          "fontes": [{"nome": "Folha de S.Paulo", "url": "https://www1.folha.uol.com.br/folha-social-mais/2026/11/integracao-na-america-latina-pode-tirar-regiao-de-crescimento-mediocre-diz-presidente-do-caf.shtml"}]
+          "fontes": [{"nome": "The European Post", "url": "https://theeuropeanpost.eu/brussels-today/section-301-tariffs-test-the-15-percent-ceiling-in-eu-us-trade/"}]
         }
       ]
     },
@@ -160,43 +144,37 @@
         {
           "id": "ia-1",
           "tag": "Google Gemini",
-          "data": "23–24/11/2026",
-          "titulo": "Gemini 4 Neon estreia para engenharia complexa e Google AI Pro ganha 50% off",
+          "data": "25–26/11/2026",
+          "titulo": "Gemini ganha alertas no Google Mensagens e segmentação de arquivos na API",
           "paragrafos": [
-            "O Google lançou o Gemini 4 Neon para engenharia de software complexa e ciência (61 pontos no Artificial Analysis Intelligence Index, #3 geral no nível xhigh), disponível na API paga e planos Google AI Pro e Ultra.",
-            "Na Black Friday, o plano anual Google AI Pro caiu 50% (R$ 484,90/ano, cerca de R$ 40,41/mês)."
+            "O Google Mensagens integrou o Gemini Tasks para avisar sobre entregas e promoções, e a API do Gemini ganhou seleção de trechos de PDFs, planilhas e vídeos para reduzir custos de tokens."
           ],
           "fontes": [
-            {"nome": "Blog Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"},
-            {"nome": "Canaltech", "url": "https://canaltech.com.br/mercado/gemini-esta-com-50-de-desconto-na-black-friday-veja-como-aproveitar/"}
+            {"nome": "Canaltech", "url": "https://canaltech.com.br/apps/novo-gemini-no-google-mensagens-avisa-sobre-entregas-e-promocoes-que-te-interessam/"},
+            {"nome": "Times Brasil | CNBC", "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/novo-recurso-no-gemini-reduz-custos-com-processamento/"}
           ]
         },
         {
           "id": "ia-2",
           "tag": "OpenAI GPT",
-          "data": "24–25/11/2026",
-          "titulo": "GPT-6 projeta estruturas e sequências de proteínas usando apenas raciocínio e código",
+          "data": "25/11/2026",
+          "titulo": "OpenAI unifica Chat e Work no ChatGPT e usuários intensos podem atingir limites antes",
           "paragrafos": [
-            "Estudo da OpenAI mostrou que a família GPT-6 cria proteínas e sequências de aminoácidos sem modelos biológicos dedicados na fase de design, usando linguagem natural e execução de código.",
-            "Em testes de laboratório com a Onava, 35 de 322 candidatos do GPT-6.2 (10,9%) mostraram ligação em cinco alvos."
+            "A OpenAI iniciou a liberação do Chat e Work unificados para assinantes Pro com medidor compartilhado de uso, mantendo ilimitadas apenas as conversas no modelo Instant."
           ],
-          "fontes": [
-            {"nome": "OpenAI", "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"},
-            {"nome": "AI Brasil", "url": "https://aibrasil.ai/noticia/gpt-6-projeta-proteinas-sem-depender-de-modelos-especializados-de-biologia"}
-          ]
+          "fontes": [{"nome": "TechCrunch", "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"}]
         },
         {
           "id": "ia-3",
           "tag": "Anthropic Claude",
-          "data": "20–25/11/2026",
-          "titulo": "Pesquisador da Anthropic afirma ter provado a Hipótese de Riemann com ajuda do Claude",
+          "data": "25–26/11/2026",
+          "titulo": "Anthropic diversifica chips pós-IPO e CEO alerta sobre autoaperfeiçoamento de modelos",
           "paragrafos": [
-            "O matemático Levent Alpöge anunciou uma demonstração formal em Lean da Hipótese de Riemann escrita em seis semanas com apoio do Claude.",
-            "Especialistas destacam que a validação independente completa ainda levará meses. O anúncio coincidiu com a semana do IPO de US$ 81,3 bilhões da Anthropic."
+            "Documentos pós-IPO mostram a Anthropic dividindo compras entre Nvidia, Alphabet, Amazon e AMD, enquanto Dario Amodei defendeu limites ao autoaperfeiçoamento recursivo."
           ],
           "fontes": [
-            {"nome": "Revista Quero", "url": "https://querobolsa.com.br/revista/ia-claude-hipotese-de-riemann"},
-            {"nome": "StartSe", "url": "https://www.startse.com/artigos/ia-em-2026-a-linha-do-tempo-do-ano-que-define-2027/"}
+            {"nome": "Motley Fool", "url": "https://www.fool.com/investing/2026/11/25/anthropic-s-chip-choices-could-change-the-nvidia-story-here-s-how/"},
+            {"nome": "AIbase News", "url": "https://news.aibase.com/news/32537"}
           ]
         }
       ]
@@ -211,20 +189,20 @@
         {
           "id": "int-1",
           "tag": "CT Parque Gigante • Brasileirão",
-          "data": "25/11/2026",
-          "titulo": "Inter inicia preparação no Parque Gigante para duelo contra o RB Bragantino",
+          "data": "26/11/2026",
+          "titulo": "Alan Patrick volta e Alerrandro desfalca o Inter contra o Bragantino no Beira-Rio",
           "paragrafos": [
-            "O elenco colorado treinou na manhã desta quarta-feira (25/11) mirando o duelo de domingo (29/11), às 18h30, no Beira-Rio, pela 37ª rodada do Brasileirão 2026, após o revés por 5 a 2 diante do Vitória."
+            "No treino desta quinta-feira (26/11), Eduardo Baptista orientou atividades táticas para o jogo de domingo (29/11) às 18h30. Alan Patrick retorna de suspensão e Alerrandro está fora pelo 3º cartão amarelo."
           ],
-          "fontes": [{"nome": "Site Oficial do Inter", "url": "https://internacional.com.br/noticias/masculino/equipe-se-prepara-para-enfrentar-o-bragantino"}]
+          "fontes": [{"nome": "Site Oficial do Inter", "url": "https://internacional.com.br/noticias/masculino/preparacao-intensificada-para-confronto-no-gigante"}]
         },
         {
           "id": "int-2",
           "tag": "Beira-Rio • Serviço de Jogo",
-          "data": "25/11/2026",
+          "data": "25–26/11/2026",
           "titulo": "Serviço de jogo para Inter x Bragantino destaca acesso exclusivo por biometria facial",
           "paragrafos": [
-            "Portões abrem às 16h30 de domingo (29/11) e fecham aos 20 minutos do 2º tempo. Sócio Coloradinho precisa confirmar Check-In e crianças não sócias de 5 a 11 anos devem emitir ingresso gratuito no Mundo Colorado."
+            "Portões abrem às 16h30 de domingo (29/11) e fecham aos 20 minutos do 2º tempo. Sócio Coloradinho confirma Check-In e crianças não sócias de 5 a 11 anos emitem ingresso gratuito no Mundo Colorado."
           ],
           "fontes": [{"nome": "Serviço de Jogo", "url": "https://internacional.com.br/noticias/masculino/servico-de-jogo-internacional-x-rb-bragantino-37-rodada-brasileirao-2026"}]
         }
@@ -239,33 +217,36 @@
       "itens": [
         {
           "id": "eng-1",
-          "tag": "Carbono Negativo",
-          "metrica": "-14 kg CO2/m³",
-          "titulo": "Concreto com Biochar sequestra carbono e atinge balanço negativo em piloto",
+          "tag": "Materiais Biogênicos",
+          "metrica": "Autorregenerativo",
+          "titulo": "Concreto autorregenerativo com bactérias sela fissuras automaticamente",
           "paragrafos": [
-            "A Holcim apresentou concreto com biochar de resíduos florestais e borra de café em piloto no Canary Wharf (Londres), alcançando pegada líquida de -14 kg de CO2/m³ (ciclo A1–A3)."
+            "Estudos de 2026 consolidam mecanismos de cicatrização biogênica e encapsulamento químico para selar microfissuras em pontes, túneis e obras marítimas."
           ],
-          "fontes": [{"nome": "Holcim", "url": "https://www.holcim.com/who-we-are/our-stories/construction-innovations-in-2026"}]
+          "fontes": [
+            {"nome": "EPJ Conferences", "url": "https://www.epj-conferences.org/articles/epjconf/abs/2026/11/epjconf_staaar2026_05005/epjconf_staaar2026_05005.html"},
+            {"nome": "IJOER", "url": "https://ijoer.com/blog/self-healing-smart-concrete-the-future-of-sustainable-construction"}
+          ]
         },
         {
           "id": "eng-2",
-          "tag": "Impressão 3D • MIT",
-          "metrica": "Ponte 2,3 m",
-          "titulo": "MIT integra limites de impressoras 3D à otimização topológica de pontes",
+          "tag": "Infraestrutura Inteligente",
+          "metrica": "Digital Twins",
+          "titulo": "Gêmeos Digitais conectam BIM, sensores IoT e IA em grandes pontes e túneis",
           "paragrafos": [
-            "Pesquisadores do MIT embutiram restrições reais de bicos e trajetórias contínuas no cálculo estrutural, validando o método em uma ponte de concreto impressa de 2,3 metros submetida a ensaio de carga."
+            "Modelos dinâmicos atualizados em tempo real por sensores estruturais permitem detectar deterioração precoce e otimizar manutenção ao longo do ciclo de vida."
           ],
-          "fontes": [{"nome": "MIT News", "url": "https://news.mit.edu/2026/3d-printed-bridge-points-to-greener-construction-0715"}]
+          "fontes": [{"nome": "JCEMA", "url": "https://www.jcema.com/news?newsCode=3747"}]
         },
         {
           "id": "eng-3",
-          "tag": "Materiais Avançados",
-          "metrica": "UHPC + Fibras",
-          "titulo": "Concreto de Ultra-Alto Desempenho (UHPC) avança na reabilitação leve de pontes",
+          "tag": "Industrialização",
+          "metrica": "Modular & BIM",
+          "titulo": "Construção modular e pré-fabricação reduzem resíduos e prazos em canteiros",
           "paragrafos": [
-            "Com relação água/aglomerante ultrabaixa, empacotamento granular denso e fibras de aço, o UHPC consolida-se em 2026 em juntas pré-moldadas e reforço de tabuleiros com maior controle de fissuração."
+            "Debates recentes do setor destacam a migração para elementos pré-fabricados integrados ao BIM e monitoramento geotécnico de encostas."
           ],
-          "fontes": [{"nome": "The Concrete Talk", "url": "https://theconcretetalk.com/concrete-technology-innovations"}]
+          "fontes": [{"nome": "CREA-SC", "url": "https://portal.crea-sc.org.br/construcao-civil-em-transformacao-tecnologia-sustentabilidade-e-novos-desafios-profissionais/"}]
         }
       ]
     },
@@ -278,33 +259,33 @@
       "itens": [
         {
           "id": "gam-1",
-          "tag": "Lançamentos",
-          "data": "23–29/11/2026",
-          "titulo": "Semana pós-GTA 6 traz 32 novos jogos para consoles e PC",
+          "tag": "PlayStation Plus",
+          "data": "25/11/2026",
+          "titulo": "PS Plus de dezembro confirma Tony Hawk 3+4, Dragon Ball Xenoverse 2 e Amnesia",
           "paragrafos": [
-            "Entre 23 e 29 de novembro chegam 32 títulos para PS5, Xbox Series, Switch e PC, incluindo Deep Rock Galactic: Survivor – Knockout Expansion, Arctic Drive e Storage Hunter Simulator."
+            "A Sony revelou o catálogo mensal de dezembro de 2026, disponível para resgate entre 1º de dezembro e 4 de janeiro de 2027."
           ],
-          "fontes": [{"nome": "Oficina da Net", "url": "https://www.oficinadanet.com.br/games/74358-lancamentos-jogos-semana-23-a-29-novembro-2026"}]
+          "fontes": [{"nome": "Última Ficha", "url": "https://ultimaficha.com.br/2026/11/25/playstation-plus-dezembro-2026/"}]
         },
         {
           "id": "gam-2",
-          "tag": "Xbox",
-          "data": "23–27/11/2026",
-          "titulo": "Programação Xbox mistura automação cozy, sobrevivência e co-op de sofá",
+          "tag": "GTA 6 • PC",
+          "data": "24–25/11/2026",
+          "titulo": "Rockstar derruba projeto não oficial que tentava portar GTA 6 para PC",
           "paragrafos": [
-            "Destaques oficiais da semana incluem Jaden Industries: Cozy Automation Puzzler, The Spotter: Dig or Die e Bungle Brawl: Couch Co-op Party."
+            "O grupo Project Leonida recompilava arquivos vazados para rodar Grand Theft Auto VI no Windows; medida levou ao encerramento imediato do projeto."
           ],
-          "fontes": [{"nome": "Notícias Guará", "url": "https://www.noticiasguara.com.br/noticias/xbox-inicia-semana-com-novos-jogos-de-estrategia-sobrevivencia-e-acao-cooperativa"}]
+          "fontes": [{"nome": "Última Ficha", "url": "https://ultimaficha.com.br/2026/11/24/gta-6-projeto-pc-encerrado/"}]
         },
         {
           "id": "gam-3",
-          "tag": "Adaptação • Netflix",
-          "data": "Nov/2026",
-          "titulo": "Donald Glover vai escrever, produzir e estrelar série live-action de PUBG na Netflix",
+          "tag": "Hardware • GPUs",
+          "data": "25/11/2026",
+          "titulo": "NVIDIA deve cortar fornecimento global de GPUs GeForce em até 30% até janeiro",
           "paragrafos": [
-            "Em parceria com a Krafton, Donald e Stephen Glover comandam a série live-action de PUBG: Battlegrounds na Netflix, aproveitando a alta de 25% na receita da marca em 2026."
+            "Parceiros foram notificados sobre redução de estoque entre novembro e janeiro de 2027, movimento que pode pressionar preços no varejo."
           ],
-          "fontes": [{"nome": "Rolling Stone Brasil", "url": "https://rollingstone.com.br/entretenimento/donald-glover-vai-produzir-serie-live-action-de-pubg-para-a-netflix/"}]
+          "fontes": [{"nome": "Última Ficha", "url": "https://ultimaficha.com.br/2026/11/25/nvidia-reduz-oferta-placas-video/"}]
         }
       ]
     },
@@ -318,14 +299,14 @@
         {
           "id": "sw-1",
           "tag": "★ Star Wars • 50 Anos",
-          "data": "23/11/2026",
-          "titulo": "Star Wars original (1977) ganha relançamento inédito em IMAX 70mm em fevereiro de 2027",
+          "data": "Nov/2026",
+          "titulo": "Disney detalha pacote dos 50 anos de Star Wars: relançamento de 1977, filme com Ryan Gosling e doc no Disney+",
           "paragrafos": [
-            "Para celebrar os 50 anos da estreia, Star Wars: Episódio IV – Uma Nova Esperança voltará aos cinemas em exibição inédita em película IMAX 70mm em 18 de fevereiro de 2027, integrando ações comemorativas que incluem uma parceria global com a Aston Martin."
+            "A celebração de 2027 terá o retorno do Episódio IV em fevereiro, Star Wars: Starfighter com Ryan Gosling em 28 de maio de 2027 e o documentário The Hero Awakens no Disney+ em 4 de maio."
           ],
           "fontes": [
-            {"nome": "Canaltech", "url": "https://canaltech.com.br/entretenimento/star-wars-original-ganha-relancamento-inedito-em-imax-70mm-veja-data-de-estreia/"},
-            {"nome": "ABC do ABC", "url": "https://www.abcdoabc.com.br/aston-martin-e-star-wars-50-anos-da-franquia/"}
+            {"nome": "Capricho", "url": "https://capricho.abril.com.br/entretenimento/guerra-nas-estrelas-star-wars-volta-aos-cinemas-em-comemoracao-aos-50-anos-da-franquia/"},
+            {"nome": "Veja", "url": "https://veja.abril.com.br/cultura/50-anos-de-star-wars-confira-programacao-organizada-pela-disney-para-comemorar-em-2027/"}
           ]
         }
       ]
@@ -340,37 +321,39 @@
         {
           "id": "ext-1",
           "destaque": true,
-          "tag": "⚔️ História Militar • 1943",
-          "data": "Segunda Guerra Mundial",
-          "titulo": "Operação Mincemeat: o cadáver fictício que enganou Hitler e abriu caminho para a Sicília",
+          "tag": "⚔️ História Militar • 216 a.C.",
+          "data": "Segunda Guerra Púnica",
+          "titulo": "Batalha de Canas: a manobra de cerco duplo de Aníbal que destruiu 8 legiões romanas",
           "paragrafos": [
-            "Em 1943, para esconder que os Aliados invadiriam a Sicília, os oficiais britânicos Ewen Montagu e Charles Cholmondeley vestiram o corpo de Glyndwr Michael como o fictício Major William Martin, com cartas falsas indicando que o ataque real ocorreria na Grécia e na Sardenha.",
-            "Lançado na costa da Espanha em abril de 1943, o dossiê chegou rapidamente a Berlim. Hitler deslocou divisões blindadas da Sicília para a Grécia, garantindo o sucesso do desembarque aliado em julho de 1943."
+            "Em agosto de 216 a.C., Aníbal Barca atraiu cerca de 80 mil soldados romanos para o centro recuado de sua linha em Canas e fechou os flancos e a retaguarda com a cavalaria, infligindo entre 45 mil e 60 mil baixas em uma das manobras mais estudadas da história militar."
           ],
-          "fontes": [{"nome": "Aventuras na História", "url": "https://aventurasnahistoria.com.br/noticias/reportagem/operacao-mincemeat-quando-um-cadaver-enganou-hitler.phtml"}]
+          "fontes": [
+            {"nome": "Aventuras na História", "url": "https://aventurasnahistoria.com.br/noticias/acervo/anibal-terror-romanos-434822.phtml"},
+            {"nome": "National Geographic", "url": "https://www.nationalgeographic.pt/historia/anibal-o-mito-e-a-estrategia_3257"}
+          ]
         },
         {
           "id": "ext-2",
           "tag": "💡 Curiosidade Pouco Conhecida",
-          "data": "3 de setembro de 1967",
-          "titulo": "Dagen H: o domingo em que a Suécia trocou a mão de direção do país inteiro às 5h",
+          "data": "Biologia Marinha",
+          "titulo": "Por que o polvo tem três corações, sangue azul e dois terços dos neurônios nos braços",
           "paragrafos": [
-            "Apesar de 82,9% terem votado contra no referendo de 1955, a Suécia trocou o trânsito da esquerda para a direita em 3 de setembro de 1967 para alinhar-se aos vizinhos escandinavos. Houve 157 batidas leves sem mortes no dia, e os óbitos no trânsito caíram 20% no primeiro ano."
+            "O polvo usa hemocianina à base de cobre (sangue azul) para transportar oxigênio em águas frias. Dois corações bombeiam para as brânquias e o terceiro — que para ao nadar rápido — irriga o corpo, enquanto dois terços dos neurônios ficam nos tentáculos."
           ],
           "fontes": [
-            {"nome": "AutoPapo", "url": "https://autopapo.com.br/noticia/10-curiosidades-carros/"},
-            {"nome": "Listen & Learn", "url": "https://www.listenandlearn.com.br/blog/lado-dirigir-paises/"}
+            {"nome": "Metrópoles", "url": "https://www.metropoles.com/ciencia/tres-coracoes-anatomia-polvo"},
+            {"nome": "National Geographic", "url": "https://www.nationalgeographic.pt/mundo-animal/6-curiosidades-polvos_4353"}
           ]
         },
         {
           "id": "ext-3",
           "tag": "😄 Piada do Almoço",
           "data": "Pausa leve",
-          "titulo": "O engenheiro civil e o arquiteto no restaurante",
+          "titulo": "A reunião do café e da planilha",
           "paragrafos": [
-            "Um engenheiro civil e um arquiteto estão almoçando juntos quando o garçom pergunta se o engenheiro acha que o copo está meio cheio ou meio vazio."
+            "O chefe entra na sala às 11h55 e pergunta para a equipe: \"Pessoal, quanto tempo vocês acham que falta para entregar esse orçamento?\""
           ],
-          "piadaResposta": "O engenheiro olha bem para o copo, faz uma conta rápida no guardanapo e responde: \"Nem meio cheio, nem meio vazio. Esse copo simplesmente foi superdimensionado com coeficiente de segurança igual a 2!\"",
+          "piadaResposta": "O estagiário olha para o relógio e responde: \"Depende, chefe: no cronograma do Excel faltam duas semanas, mas no meu estômago já deu meio-dia há quinze minutos!\"",
           "fontes": []
         }
       ]
